@@ -10,11 +10,12 @@ Sharper 4× textures, clearer menus and a wider camera zoom for **Dungeon Keeper
 
 Run the installer again to change resolution or **Uninstall** and restore the original game files.
 
-![Torch and stonework with HD off and on](media/torch-wall.gif)
+<img src="media/torch-wall.gif" width="100%" alt="Torch and stonework with HD off and on">
 
-<p align="center">
-  <img src="media/imp.gif" width="49%" alt="Imp running with HD off and on">
-  <img src="media/goblin.gif" width="49%" alt="Goblin walking with HD off and on">
-  <img src="media/dungeon-door.gif" width="49%" alt="Treasury door and gold with HD off and on">
-  <img src="media/horned-reaper.gif" width="49%" alt="Horned Reaper walking with HD off and on">
-</p>
+<img src="media/imp.gif" width="100%" alt="Imp running with HD off and on">
+
+<img src="media/goblin.gif" width="100%" alt="Goblin walking with HD off and on">
+
+<img src="media/dungeon-door.gif" width="100%" alt="Treasury door and gold with HD off and on">
+
+<img src="media/horned-reaper.gif" width="100%" alt="Horned Reaper walking with HD off and on">
