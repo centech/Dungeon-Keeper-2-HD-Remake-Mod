@@ -19,3 +19,7 @@ Run the installer again to change resolution or **Uninstall** and restore the or
 <img src="media/dungeon-door.gif" width="100%" alt="Treasury door and gold with HD off and on">
 
 <img src="media/horned-reaper.gif" width="100%" alt="Horned Reaper walking with HD off and on">
+
+<img src="media/bile-demon.gif" width="100%" alt="Bile Demon walking with HD off and on">
+
+<img src="media/salamander.gif" width="100%" alt="Salamander walking with HD off and on">
