@@ -4,6 +4,8 @@ Sharper 4× textures, clearer menus and a wider camera zoom for **Dungeon Keeper
 
 **[Download the installer](https://github.com/centech/Dungeon-Keeper-2-HD-Remake-Mod/releases/latest/download/DK2HD-Setup.exe)**
 
+> **Antivirus notice** — Some antivirus tools have flagged `DK2HD-Setup.exe` (v1.0.0). These alerts may be false positives. If you see a warning, review the [VirusTotal report](https://www.virustotal.com/gui/file/05881762aefbf61ddd77ef161b9aeb22528f8b6e5639b32c54ee8d5bc181c98c) before installing.
+
 1. Close the game and run **DK2HD-Setup.exe**.
 2. Check your game folder, choose a resolution and click **Install**. The installer downloads the texture pack automatically.
 3. Launch the game through Steam. Press **Ctrl+H** to switch HD on or off and use the **mouse wheel** to zoom.
